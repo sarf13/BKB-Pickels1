@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BKB Foods | Andhra Pickles &amp; Karam Podi, Coming to Bengaluru</title>
+<meta name="description" content="Register your interest in BKB Foods: Andhra pickles and karam podi, sourced from Vijayawada, coming to Bengaluru.">
+<meta property="og:title" content="BKB Foods | Taste of Andhra">
+<meta property="og:description" content="Andhra pickles and podi, coming to Bengaluru.">
+<meta property="og:image" content="images/logo.png">
+<link rel="icon" href="images/logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Tammudu+2:wght@600;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--red:#F90028;--wine:#64102E;--cream:#FFF8F3;--grey:#F5F5F5;--ink:#252525}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font:400 1rem/1.6 Figtree,system-ui,sans-serif;color:var(--ink);background:#fff}
+h1,h2,h3,.brand{font-family:'Baloo Tammudu 2',system-ui,sans-serif;line-height:1.15;color:var(--wine)}
+h2{font-size:clamp(1.8rem,4vw,2.7rem);margin-bottom:12px}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1120px,92%);margin:auto}
+section{padding:72px 0}
+.cream{background:var(--cream)}.grey{background:var(--grey)}
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid #eee}
+nav{display:flex;justify-content:space-between;align-items:center;min-height:64px;flex-wrap:wrap}
+.brand{font-size:1.4rem;text-decoration:none}
+#menu{display:flex;gap:24px;list-style:none}
+#menu a{text-decoration:none;font-weight:600}
+#burger{display:none}
+.btn{display:inline-block;background:var(--wine);color:#fff;border:2px solid var(--wine);border-radius:40px;padding:12px 24px;font:600 .95rem Figtree,sans-serif;cursor:pointer;text-decoration:none;text-align:center;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.alt{background:#fff;color:var(--wine)}
+:focus-visible{outline:3px solid #ffb000;outline-offset:2px}
+.hero{background:var(--red);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
+.hero h1{color:#fff;font-size:clamp(2.4rem,6vw,4.4rem);margin-bottom:16px}
+.hero p{font-size:1.15rem;margin-bottom:14px}
+.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.logo{width:min(380px,100%);margin:auto;animation:in .8s ease both}
+@keyframes in{from{opacity:0;transform:scale(.94)}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;margin-top:28px}
+.card{background:#fff;border:1px solid #eee;border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.photo{aspect-ratio:4/3;background:var(--wine);color:#fff;display:grid;place-items:center;text-align:center;position:relative}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.body{padding:18px;display:flex;flex-direction:column;gap:10px;flex:1}
+.body p{flex:1}
+.feature{border-top:4px solid var(--red);padding-top:12px}
+form{background:#fff;border-radius:24px;padding:clamp(18px,4vw,36px);margin-top:26px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.full,fieldset{grid-column:1/-1}
+fieldset{border:0}
+legend,label.f{font-weight:600}
+label.f{display:block}
+input:not([type=checkbox]),select,textarea{width:100%;padding:12px;margin-top:5px;border:1px solid #bbb;border-radius:12px;font:inherit;background:#fff;color:var(--ink)}
+.checks{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:8px}
+.hp{position:absolute;left:-9999px}
+#status{grid-column:1/-1;font-weight:600}
+#status:not(:empty){padding:14px;border-radius:12px;background:var(--grey)}
+#status.ok{background:#e5f6e8;color:#14532d}#status.bad{background:#fde8e8;color:#8a0f1f}
+details{background:#fff;border:1px solid #e5e5e5;border-radius:14px;padding:14px 18px;margin-top:10px}
+summary{font-weight:600;cursor:pointer}
+.quote{border:2px dashed #c9a5b2;border-radius:22px;padding:28px}
+footer{background:var(--wine);color:#fff;padding:52px 0 100px}
+footer h3{color:#fff}footer ul{list-style:none}
+footer button{background:none;border:0;color:#fff;font:inherit;text-decoration:underline;cursor:pointer}
+#wa{position:fixed;right:16px;bottom:16px;z-index:9;background:#0b6b3a;border-color:#fff}
+dialog{margin:auto;width:min(560px,92%);border:0;border-radius:18px;padding:26px}
+dialog p{margin:10px 0}
+@media(max-width:760px){
+#burger{display:block}
+#menu{display:none;width:100%;flex-direction:column;gap:12px;padding:10px 0 18px}
+#menu.open{display:flex}
+.hero .wrap,form{grid-template-columns:1fr}
+.hero .logo{order:-1;width:220px}
+section{padding:52px 0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><nav class="wrap" aria-label="Main">
+<a class="brand" href="#home">BKB FOODS</a>
+<button id="burger" class="btn alt" aria-expanded="false" aria-controls="menu">Menu</button>
+<ul id="menu"><li><a href="#home">Home</a></li><li><a href="#products">Our Products</a></li><li><a href="#about">About Us</a></li><li><a href="#contact">Contact Us</a></li><li><a href="#register">Register Interest</a></li></ul>
+</nav></header>
+
+<main>
+<section class="hero" id="home"><div class="wrap">
+<div>
+<h1>Bring the Real Taste of Andhra to Bengaluru!</h1>
+<p>From traditional Andhra pickles to homemade karam podi, discover authentic flavours inspired by Vijayawada.</p>
+<p>Something delicious is coming to Bengaluru. Register your interest and be among the first to experience BKB Foods.</p>
+<div class="row"><a class="btn" href="#products">EXPLORE OUR FLAVOURS</a><a class="btn alt" href="#register">GET EARLY ACCESS</a></div>
+</div>
+<img class="logo" src="images/logo.png" alt="BKB Foods, Taste of Andhra" onerror="this.replaceWith(Object.assign(document.createElement('p'),{textContent:'TASTE OF ANDHRA'}))">
+</div></section>
+
+<section id="products" class="cream"><div class="wrap">
+<h2>Our Flavours</h2><p>Pick a favourite and register your interest.</p>
+<div class="grid" id="cards"></div>
+</div></section>
+
+<section><div class="wrap grid">
+<h3 class="feature">Authentic Andhra Flavours</h3><h3 class="feature">Traditional Food Inspiration</h3><h3 class="feature">Carefully Selected Ingredients</h3><h3 class="feature">Bringing Vijayawada Taste to Bengaluru</h3>
+</div></section>
+
+<section id="register" class="grey"><div class="wrap">
+<h2>LOVE ANDHRA PICKLES? WE WANT TO HEAR FROM YOU!</h2>
+<p>Tell us what you love. We will let you know when BKB Foods launches in Bengaluru.</p>
+<form id="lead" novalidate>
+<label class="f">Full Name *<input name="name" required maxlength="80" autocomplete="name"></label>
+<label class="f">Mobile Number *<input name="mobile" type="tel" required autocomplete="tel" placeholder="10-digit mobile"></label>
+<label class="f">WhatsApp Number (if different)<input name="whatsapp" type="tel"></label>
+<label class="f">Bengaluru Location / Area *<input name="area" required maxlength="100"></label>
+<label class="f full">Email Address (optional)<input name="email" type="email" maxlength="120" autocomplete="email"></label>
+<fieldset><legend>Which products are you interested in? *</legend><div class="checks" id="choices"></div></fieldset>
+<label class="f">Preferred Pack Size<select name="pack"><option>Not decided</option><option>100g</option><option>200g</option><option>500g</option></select></label>
+<label class="f">How often would you purchase?<select name="frequency"><option>Just exploring</option><option>Weekly</option><option>Monthly</option><option>Occasionally</option></select></label>
+<label class="f full">Additional message (optional)<textarea name="message" rows="3" maxlength="500"></textarea></label>
+<label class="hp" aria-hidden="true">Leave empty<input name="website" tabindex="-1" autocomplete="off"></label>
+<label class="full"><input type="checkbox" name="consent" required> I agree to be contacted by BKB Foods regarding product availability, offers and launch updates.</label>
+<button class="btn full" type="submit">REGISTER MY INTEREST</button>
+<p id="status" role="status" aria-live="polite"></p>
+</form>
+</div></section>
+
+<section id="about" class="cream"><div class="wrap" style="max-width:720px">
+<h2>A Little Taste of Andhra, A Lot of Love.</h2>
+<p>BKB Foods was created from our love for authentic Andhra food and traditional flavours. Inspired by Vijayawada's food culture, we aim to bring the taste of Andhra pickles and homemade podis to food lovers in Bengaluru.</p><br>
+<p>From our signature Moringa Karam Podi to traditional Gongura and Mango Pickles, every product represents our passion for authentic flavours.</p><br>
+<p>Our journey is just beginning, and we would love you to be part of it.</p>
+</div></section>
+
+<section><div class="wrap">
+<h2>Flavours Worth Sharing</h2>
+<div class="grid"><p class="quote">Customer reviews will appear here after launch.</p><p class="quote">Tried our pickles or podi after launch? Your words could be here.</p></div>
+</div></section>
+
+<section class="grey"><div class="wrap" style="max-width:760px">
+<h2>Questions</h2>
+<!-- Edit answers here -->
+<details><summary>Where are BKB Foods products sourced from?</summary><p>Our products are sourced from Vijayawada, Andhra Pradesh.</p></details>
+<details><summary>Do you deliver across Bengaluru?</summary><p>Delivery areas are not confirmed yet. Register with your area and we will update you.</p></details>
+<details><summary>What pickle varieties are available?</summary><p>We plan to offer Chicken, Gongura and Mango Avakaya pickles, plus Moringa Karam Podi. Availability will be confirmed at launch.</p></details>
+<details><summary>How can I register my interest?</summary><p>Fill in the <a href="#register">interest form</a> or message us on WhatsApp.</p></details>
+<details><summary>How can I place an order?</summary><p>Ordering details will be shared at launch. Registering interest is not an order.</p></details>
+<details><summary>How do I know the storage requirements?</summary><p>Please follow the instructions on the product pack, or ask us before buying.</p></details>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap grid">
+<div><h3>BKB FOODS</h3><p>TASTE OF ANDHRA</p><p>Have questions? Chat with BKB Foods!</p></div>
+<div><h3>Products</h3><ul><li><a href="#p0">Moringa Karam Podi</a></li><li><a href="#p1">Chicken Pickle</a></li><li><a href="#p2">Gongura Pickle</a></li><li><a href="#p3">Mango Avakaya</a></li></ul></div>
+<div><h3>Quick links</h3><ul><li><a href="#home">Home</a></li><li><a href="#products">Our Products</a></li><li><a href="#about">About Us</a></li><li><a href="#contact">Contact Us</a></li><li><a href="#register">Register Interest</a></li></ul></div>
+<div><h3>Contact</h3><p>Location: Bengaluru, Karnataka, India.<br>Sourcing: Vijayawada, Andhra Pradesh.</p><p><a data-wa href="#">WhatsApp us</a><br><a id="ig" href="#">Instagram</a><br><a id="mail" href="#">Email</a></p>
+<button data-dlg="privacy">Privacy policy</button> <button data-dlg="terms">Terms</button></div>
+</div></footer>
+
+<a id="wa" class="btn" data-wa href="#" aria-label="Chat with BKB Foods on WhatsApp">WhatsApp us</a>
+
+<dialog id="privacy"><h2>Privacy policy</h2><p>We collect the details you enter in the form to contact you about availability, offers and launch updates. They are stored in Google Sheets using Google services. We do not sell them.</p><p>To see, correct or delete your details, or withdraw consent, email us using the link in the footer.</p><form method="dialog" style="display:block;padding:0"><button class="btn">Close</button></form></dialog>
+<dialog id="terms"><h2>Terms</h2><p>Registering interest is not an order or a promise of supply. Products, availability, delivery areas and offers will be confirmed separately.</p><form method="dialog" style="display:block;padding:0"><button class="btn">Close</button></form></dialog>
+
+<script>
+// ===== EDIT THESE =====
+const BACKEND_URL = "PASTE_APPS_SCRIPT_WEB_APP_URL";
+const WHATSAPP_NUMBER = "91XXXXXXXXXX";
+const INSTAGRAM_URL = "https://instagram.com/YOUR_HANDLE";
+const EMAIL = "hello@example.com";
+// ======================
+const products = [
+ ["Moringa Karam Podi","moringa-karam-podi","Traditional Andhra-style spicy karam podi made with moringa leaves. A delicious accompaniment to rice, idli and dosa."],
+ ["Chicken Pickle","chicken-pickle","A traditional spicy Andhra chicken pickle speciality for non-vegetarian food lovers."],
+ ["Gongura Pickle","gongura-pickle","Experience the distinctive tangy and spicy flavour of traditional Andhra gongura pickle."],
+ ["Mango Avakaya","mango-avakaya","Authentic Andhra mango pickle bringing traditional regional flavours to your dining table."]];
+const $ = s => document.querySelector(s);
+const form = $("#lead"), status = $("#status"), button = form.querySelector("[type=submit]");
+
+$("#cards").innerHTML = products.map(([n,f,d],i) => `<article class="card" id="p${i}">
+<div class="photo"><h3 style="color:#fff">${n}</h3><img src="images/${f}.jpg" alt="${n}" loading="lazy" width="800" height="600" onerror="this.remove()"></div>
+<div class="body"><h3>${n}</h3><p>${d}</p><button class="btn" data-pick="${i}">I'm Interested</button><button class="btn alt" data-ask="${i}">Enquire on WhatsApp</button></div></article>`).join("");
+$("#choices").innerHTML = [...products.map(p => p[0]), "Interested in all products"].map(n => `<label><input type="checkbox" name="products" value="${n}"> ${n}</label>`).join("");
+const boxes = [...form.querySelectorAll("[name=products]")];
+$("#choices").onchange = e => {
+  const all = boxes[4];
+  if (e.target === all) boxes.forEach(b => b.checked = all.checked);
+  else all.checked = boxes.slice(0,4).every(b => b.checked);
+};
+
+function openWA(text) {
+  if (!/^91\d{10}$/.test(WHATSAPP_NUMBER)) return alert("WhatsApp is not set up yet. Please use the interest form.");
+  window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`, "_blank", "noopener");
+}
+document.addEventListener("click", e => {
+  const t = e.target.closest("[data-pick],[data-ask],[data-wa],[data-dlg],#menu a");
+  if (!t) return;
+  if (t.dataset.pick) { boxes[t.dataset.pick].checked = true; $("#register").scrollIntoView(); form.elements.name.focus({preventScroll:true}); }
+  else if (t.dataset.ask) openWA(`Hello BKB Foods! I am interested in your ${products[t.dataset.ask][0]}. Please share the product details and availability.`);
+  else if (t.hasAttribute("data-wa")) { e.preventDefault(); openWA("Hello BKB Foods! I have a question."); }
+  else if (t.dataset.dlg) document.getElementById(t.dataset.dlg).showModal();
+  else { $("#menu").classList.remove("open"); $("#burger").setAttribute("aria-expanded", false); }
+});
+$("#burger").onclick = () => $("#burger").setAttribute("aria-expanded", $("#menu").classList.toggle("open"));
+$("#ig").href = INSTAGRAM_URL; $("#mail").href = "mailto:" + EMAIL;
+
+const phone = v => { const d = v.replace(/[\s-]/g,"").replace(/^(\+91|91(?=\d{10}$)|0)/,""); return /^[6-9]\d{9}$/.test(d) ? d : null; };
+const say = (msg, type="") => { status.textContent = msg; status.className = type; };
+let sending = false, lastSent = "";
+
+form.addEventListener("submit", async e => {
+  e.preventDefault();
+  if (sending) return;
+  const el = form.elements;
+  const data = new URLSearchParams(new FormData(form));
+  const picked = boxes.slice(0,4).filter(b => b.checked).map(b => b.value);
+  const mobile = phone(el.mobile.value);
+  const wa = el.whatsapp.value.trim() ? phone(el.whatsapp.value) : "";
+  let bad;
+  if (el.name.value.trim().length < 2) bad = [el.name,"Enter your full name."];
+  else if (!mobile) bad = [el.mobile,"Enter a valid 10-digit Indian mobile number."];
+  else if (wa === null) bad = [el.whatsapp,"Enter a valid WhatsApp number or leave it empty."];
+  else if (!el.area.value.trim()) bad = [el.area,"Enter your Bengaluru area."];
+  else if (!el.email.checkValidity()) bad = [el.email,"Check your email address."];
+  else if (!picked.length) bad = [boxes[0],"Select at least one product."];
+  else if (!el.consent.checked) bad = [el.consent,"Please tick the consent box so we can contact you."];
+  if (bad) { say(bad[1],"bad"); bad[0].focus(); return; }
+
+  data.set("mobile", mobile); data.set("whatsapp", wa);
+  data.set("products", picked.join(", ")); data.set("consent", "Yes");
+  const key = data.toString();
+  if (key === lastSent) return say("We have already received this enquiry.","ok");
+  if (!BACKEND_URL.startsWith("https://")) return say("The form is not connected yet, so nothing was sent.","bad");
+
+  sending = true; button.disabled = true; button.textContent = "Sending…"; say("Sending your enquiry…");
+  const stop = new AbortController(), timer = setTimeout(() => stop.abort(), 20000);
+  try {
+    const res = await fetch(BACKEND_URL, {method:"POST", body:data, signal:stop.signal});
+    const out = await res.json();
+    if (out.ok !== true) throw new Error(out.error);
+    lastSent = key; form.reset();
+    say("Thank you for your interest in BKB Foods! Your enquiry has been received. We look forward to bringing authentic Andhra flavours to your home.","ok");
+  } catch (err) {
+    say("We could not confirm that your enquiry was received. Your details are still here, so please try again.","bad");
+  } finally {
+    clearTimeout(timer); sending = false; button.disabled = false; button.textContent = "REGISTER MY INTEREST";
+  }
+});
+</script>
+</body>
+</html>
